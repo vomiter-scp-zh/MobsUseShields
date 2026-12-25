@@ -3,6 +3,7 @@ package com.vomiter.mobsuseshields.common.event;
 import com.vomiter.mobsuseshields.common.ICanUseShieldMob;
 import com.vomiter.mobsuseshields.common.entity.ai.MobUseShieldAttackGoal;
 import com.vomiter.mobsuseshields.common.entity.ai.MobUseShieldGoal;
+import com.vomiter.mobsuseshields.common.entity.ai.ShieldControlledMeleeGoal;
 import com.vomiter.mobsuseshields.data.ModTags;
 import com.vomiter.neurolib.common.entity.generic.GoalMutateUtils;
 import net.minecraft.world.entity.EquipmentSlot;
@@ -30,6 +31,12 @@ public class EquipShieldEvent {
                 MobUseShieldAttackGoal::new,
                 new ArrayList<>()
         );
+
+        for (var wrappedGoal : mob.goalSelector.getAvailableGoals()) {
+            if (wrappedGoal.getGoal() instanceof ShieldControlledMeleeGoal) {
+                firstPriority = Math.min(firstPriority, wrappedGoal.getPriority());
+            }
+        }
 
         if (!mobUseShield.mus$shieldGoalsInjected()) {
             mob.goalSelector.addGoal(

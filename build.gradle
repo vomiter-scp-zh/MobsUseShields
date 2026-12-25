@@ -52,13 +52,16 @@ dependencies {
     compileOnly fg.deobf("curse.maven:entity-model-features-844662:8909423")
     compileOnly fg.deobf("curse.maven:entity-texture-features-fabric-568563:8789236")
 
-    runtimeOnly fg.deobf("curse.maven:entity-model-features-844662:8909423")
-    runtimeOnly fg.deobf("curse.maven:entity-texture-features-fabric-568563:8789236")
+    //runtimeOnly fg.deobf("curse.maven:entity-model-features-844662:8909423")
+    //runtimeOnly fg.deobf("curse.maven:entity-texture-features-fabric-568563:8789236")
 
     compileOnly fg.deobf("curse.maven:illagers-wear-armor-407488:5538877")
     compileOnly fg.deobf("curse.maven:guard-villagers-360203:7681617")
     runtimeOnly fg.deobf("curse.maven:guard-villagers-360203:7681617")
 
+    implementation fg.deobf("curse.maven:goety-586095:10596587")
+    implementation fg.deobf("curse.maven:patchouli-306770:7731017")
+    implementation fg.deobf("curse.maven:curios-309927:6418456")
 }
 
 

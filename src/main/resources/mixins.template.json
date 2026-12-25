@@ -7,7 +7,8 @@
     "LivingEntity_ShieldBlockEffectsMixin",
     "LivingEntityMixin",
     "MeleeAttackMixin",
-    "MobMixin"
+    "MobMixin",
+    "compat.goety.ModMeleeAttackGoalMixin"
   ],
   "client": [
     "client.AbstractZombieModelMixin",
@@ -16,8 +17,10 @@
     "client.IllagerRendererMixin",
     "compat.emf.EMFModelPartVanillaAccessor",
     "compat.emf.EMFModelPartWithStateMixin",
-    "compat.iwa.IllagerBipedRendererMixin",
-    "compat.iwa.IllagerBipedModelMixin"
+    "compat.goety.ZombieServantModelMixin",
+    "compat.goety.ZombieVillagerServantModelMixin",
+    "compat.iwa.IllagerBipedModelMixin",
+    "compat.iwa.IllagerBipedRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1
