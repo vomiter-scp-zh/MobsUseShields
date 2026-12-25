@@ -3,6 +3,7 @@
   "minVersion": "0.8",
   "package": "com.vomiter.mobsuseshields.mixin",
   "compatibilityLevel": "JAVA_17",
+  "plugin": "com.vomiter.mobsuseshields.mixin.MixinPlugin",
   "mixins": [
     "LivingEntity_ShieldBlockEffectsMixin",
     "LivingEntityMixin",
@@ -17,6 +18,9 @@
     "client.IllagerRendererMixin",
     "compat.emf.EMFModelPartVanillaAccessor",
     "compat.emf.EMFModelPartWithStateMixin",
+    "compat.goety.IllagerServantModelMixin",
+    "compat.goety.PlayerZombieModelMixin",
+    "compat.goety.VillagerServantModelMixin",
     "compat.goety.ZombieServantModelMixin",
     "compat.goety.ZombieVillagerServantModelMixin",
     "compat.iwa.IllagerBipedModelMixin",
