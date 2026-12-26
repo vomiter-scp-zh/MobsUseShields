@@ -1,6 +1,7 @@
 package com.vomiter.mobsuseshields.compat.goety;
 
 import com.Polarice3.Goety.api.entities.ally.IServant;
+import com.Polarice3.Goety.common.entities.ally.illager.cultist.MaverickServant;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.EquipmentSlot;
@@ -15,6 +16,8 @@ public final class GoetyShieldInteraction {
         ItemStack shield = event.getItemStack();
         if (!(shield.getItem() instanceof ShieldItem)) return;
         if (!(event.getTarget() instanceof Mob mob) || !(mob instanceof IServant servant)) return;
+        //Maverick has its own aiStep that is hard to integrate with.
+        if (servant instanceof MaverickServant) return;
         if (player.isSpectator() || servant.getTrueOwner() != player || !servant.canHaveWeapon()) return;
 
         if (!event.getLevel().isClientSide()) {
