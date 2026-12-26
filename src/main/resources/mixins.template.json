@@ -13,6 +13,7 @@
   ],
   "client": [
     "client.AbstractZombieModelMixin",
+    "client.SkeletonModelMixin",
     "client.HumanoidModelMixin",
     "client.IllagerModelMixin",
     "client.IllagerRendererMixin",
@@ -20,6 +21,9 @@
     "compat.emf.EMFModelPartWithStateMixin",
     "compat.goety.IllagerServantModelMixin",
     "compat.goety.PlayerZombieModelMixin",
+    "compat.goety.DrownedServantModelMixin",
+    "compat.goety.MaverickServantModelMixin",
+    "compat.goety.SkeletonServantModelMixin",
     "compat.goety.VillagerServantModelMixin",
     "compat.goety.ZombieServantModelMixin",
     "compat.goety.ZombieVillagerServantModelMixin",
